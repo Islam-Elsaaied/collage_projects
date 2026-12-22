@@ -1,0 +1,11 @@
+.vs/
+**/.vs/
+*.exe
+*.obj
+*.ilk
+*.pdb
+*.ipch
+*.vsidx
+*.suo
+*.sqlite
+*.mpack
